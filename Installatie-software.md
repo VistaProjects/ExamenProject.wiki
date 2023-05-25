@@ -11,5 +11,6 @@ Dit moet ook worden aangepast in de `database.php` file zoals volgt
 `$base_link = '/examenProject/backend/';` pas dit aan dat de naam matched met de root folder van de code dit is namelijk voor alle API en backend requests.
 
 
-## Als je alles hebt geïnstalleerd volg de stappen bij de "Hoe moet je de admin panel gebruiken?"
+## Als je alles hebt geïnstalleerd volg de stappen bij de "[Hoe moet je de admin panel gebruiken?](https://github.com/VistaProjects/ExamenProject/wiki/Hoe-moet-je-de-admin-panel-gebruiken%3F)"
+
 
