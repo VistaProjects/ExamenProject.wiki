@@ -1,5 +1,16 @@
 # Hoe moet je de software installeren? 
 
+### Backend/Database
+
+Het enige wat nodig is om de database te laten werken is de inforamtie te updaten in `backend/database.php`  
+```php
+$serverName = 'localhost';
+$userName = 'root'; // De naam van de user
+$userPassword = ''; // Het wachtwoord 
+$dbName = 'duzenco'; // De naam van de database
+```
+Dus nu is de naam `duzenco` dus deze moet aangemaakt worden en de rest gaat automatisch
+
 ### Downloads
 
 Eerst download de code met Github en unzip de zip file en plaats deze op locatie de webserver kan zien.
