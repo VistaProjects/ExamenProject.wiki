@@ -1,5 +1,3 @@
-# Hoe moet je de admin panel gebruiken?
-
 We hebben het zo gemaakt dat we componenten hebben en het werkt als volgt.
 
 ![uR74m9XaJjAQvNT](https://github.com/VistaProjects/ExamenProject/assets/38665815/6616e420-1d66-4570-88d4-1a69b39bd577)
