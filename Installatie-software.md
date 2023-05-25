@@ -8,7 +8,7 @@ Daarna unzip de file en dan moet de het zo eruit zien
 
 Er staat nu `Index of /examenProject` en dat komt omdat hij in de examenProject folder zit  
 Dit moet ook worden aangepast in de `database.php` file zoals volgt  
-`$base_link = '/examenproject/backend/';` pas dit aan dat de naam matched met de root folder van de code
+`$base_link = '/examenProject/backend/';` pas dit aan dat de naam matched met de root folder van de code dit is namelijk voor alle API en backend requests.
 
 
 ## Als je alles hebt geïnstalleerd volg de stappen bij de "Hoe moet je de admin panel gebruiken?"
