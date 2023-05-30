@@ -10,4 +10,6 @@ Aan de rechterkant staat text voor alle pagina's voor de wiki
 * [Alle gebruikte software](https://github.com/VistaProjects/ExamenProject/wiki/Alle-gebruikte-software)
 * En meer  
   
+<br>
+
 * [Klant/Gebruiker uitleg](https://github.com/VistaProjects/ExamenProject/wiki/klant-uitleg)
