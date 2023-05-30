@@ -9,3 +9,5 @@ Aan de rechterkant staat text voor alle pagina's voor de wiki
 * [API Reference](https://github.com/VistaProjects/ExamenProject/wiki/API-Reference)
 * [Alle gebruikte software](https://github.com/VistaProjects/ExamenProject/wiki/Alle-gebruikte-software)
 * En meer
+
+* Klant/Gebruiker uitleg
