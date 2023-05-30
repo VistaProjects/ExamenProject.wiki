@@ -3,7 +3,7 @@
 ![Logo](https://duzenco.nl/images/duz-co%20logo-u94586.png)
 
 
-Aan de rechterkant staat text voor alle pagina's voor de wiki
+Aan de rechterkant van deze pagina is de layout van de wiki
 
 ### Backend Gebruiker/Admin
 * [Installatie software](https://github.com/VistaProjects/ExamenProject/wiki/Installatie-software)
